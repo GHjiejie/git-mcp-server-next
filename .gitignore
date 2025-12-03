@@ -1,0 +1,9 @@
+
+# 设置忽略的文件和目录
+.DS_Store
+.vscode
+
+
+/node_modules
+/dist
+/build

@@ -1,0 +1,1 @@
+npx @modelcontextprotocol/inspector node /Users/jie/Documents/Github/git-mcp-server-next/build/index.js
